@@ -1,22 +1,25 @@
 {
-    "title": "",
-    "slug": "",
-    "description": "",
-    "authors": [
-        "",
-        ""
-    ],
-    "tags": [
-        "",
-        ""
-    ],
-    "duration": 0,
-    "prerequisites": [
-        "",
-        ""
-    ],
-    "related": [
-        "",
-        ""
-    ]
+  "title": "Exercise: SciPy Special Function Discovery",
+  "slug": "exercise-scipy-special-function-discovery",
+  "description": "Explore scipy.special to discover and apply a function of your choice.",
+  "authors": [
+    "chris-cooling",
+    "giorgia-del-missier"
+  ],
+  "tags": [
+    "python",
+    "scipy",
+    "exercise"
+  ],
+  "duration": 10,
+  "prerequisites": [
+    "scipy-special-functions",
+    "python-numpy-style-function-documentation"
+  ],
+  "related": [
+  ],
+  "python_packages": [
+    "scipy",
+    "numpy"
+  ]
 }
